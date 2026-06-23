@@ -1,0 +1,23 @@
+{
+  "name": "cnpc-api-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for CustomNPCs mod API documentation lookup",
+  "type": "module",
+  "bin": {
+    "cnpc-api-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "files": ["build"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
